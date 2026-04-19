@@ -1,0 +1,8 @@
+pypdf
+sentence-transformers
+faiss-cpu
+transformers
+huggingface_hub
+gradio
+langchain-text-splitters
+numpy
